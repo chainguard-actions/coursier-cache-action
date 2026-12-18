@@ -4,8 +4,13 @@
   "version": "v8.2.0",
   "commit_sha": "057d08c2f9a2c4e7a4d33df3aae657b7db88b8cc",
   "url": "https://github.com/coursier/cache-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/coursier/cache-action/v8.2.0/sha256-55054245f26ec776ab953be85eeb68f690222133bb35e070f9367ab4f60a7909.tar.gz",
+    "sha256": "55054245f26ec776ab953be85eeb68f690222133bb35e070f9367ab4f60a7909",
+    "size_bytes": 2625255
+  }
 }
